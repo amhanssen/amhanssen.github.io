@@ -29,19 +29,19 @@ def img(src, alt, fit=False, bg=None, ratio=None, cap=None, maxw=None):
 PROJECTS = [
   {
     "slug": "intertwine", "title": "Intertwine", "year": "2026", "featured": True,
-    "tags": "iOS app · Website · Brand · In progress",
-    "summary": "One wedding, in one place: an iPhone app (and a matching website) where couples plan events, guests and a registry, and a website where every guest RSVPs with a personal link. A work in progress, designed and built from research to working code.",
+    "tags": "iOS app · Website · Brand",
+    "summary": "One wedding, in one place: an iPhone app (and a matching website) where couples plan events, guests, a registry and vendors, and a website where every guest RSVPs with a personal link. Designed and built from research to working code.",
     "cover_phones": ["images/intertwine/o7-home.jpg", "images/intertwine/gh1-guesthome.jpg"],
-    "eyebrow": "Case study · In progress · iOS app & website · 2026",
-    "intro": "One wedding, in one place. Couples plan events, guests and a registry in an iPhone app or on the web, and each guest opens a personal invite link: no app or account needed.",
+    "eyebrow": "Case study · iOS app & website · 2026",
+    "intro": "One wedding, in one place. Couples plan events, guests, a registry and vendors in an iPhone app or on the web, and each guest opens a personal invite link: no app or account needed.",
     "buttons": [("Try the couple website", COUPLE_SITE), ("See the guest website", GUEST_SITE)],
-    "facts": [("My role", "Solo: research, UX/UI, brand, and building the app and website"), ("Status", "In progress · Fall 2026"),
+    "facts": [("My role", "Solo: research, UX/UI, brand, and building the app and website"), ("Timeline", "Fall 2026"),
               ("Course", "Everyday Enhancements, Module 3 · MassArt"), ("Tools", "Figma, Illustrator, SwiftUI, HTML/CSS/JS, Supabase")],
     "story": [
       {"type": "phonepanel", "images": [img("images/intertwine/o1-welcome.jpg", "Intertwine welcome screen"), img("images/intertwine/o7-home.jpg", "Couple home screen"), img("images/intertwine/gh1-guesthome.jpg", "Guest home screen")]},
       {"type": "split", "label": "The problem", "heading": "Wedding details live everywhere: texts, spreadsheets, websites and registries.",
        "body": ["Couples answer the same guest questions over and over, and guests dig through group chats for times, places and dress codes. Most wedding apps make guests download something or create an account first.",
-                "Intertwine splits the job in two: the couple gets an iPhone app to plan, and every guest gets one personal link that just works in their browser."]},
+                "Intertwine splits the job in two: the couple gets one place to plan, in an iPhone app or on the web, and every guest gets one personal link that just works in their browser."]},
       {"type": "images", "title": "Mapping two journeys", "label": "Site map", "cols": 1,
        "intro": "I mapped every screen for both sides: the couple setting up a wedding and the guest opening an invite. Onboarding alone became a 12-step flow, from choosing a role to publishing the first event.",
        "images": [img("images/intertwine/onboarding-map.jpg", "Onboarding flow, all screens", fit=True, bg="paper", ratio="2400/899", cap="The couple’s first-time setup, in light and dark mode, from welcome to the first published event.")]},
@@ -51,34 +51,40 @@ PROJECTS = [
                   img("images/intertwine/o55-ready.jpg", "Ready to publish", cap="A final check, then one tap sends it live."),
                   img("images/intertwine/o7-home.jpg", "Couple home", cap="Home: countdown, next event and RSVP numbers.")]},
       {"type": "phones", "title": "Running it day to day", "label": "Couple · tabs",
-       "images": [img("images/intertwine/cg2-rsvp.jpg", "RSVP tracking", cap="RSVPs from the website arrive here in real time."),
-                  img("images/intertwine/cg4-questions.jpg", "Guest questions", cap="Questions from guests, answered in one place."),
+       "images": [img("images/intertwine/cg2-rsvp.jpg", "RSVP tracking", cap="Every guest’s reply to an event, sent in from the website."),
+                  img("images/intertwine/cp1-planning.jpg", "Planning tab", cap="To-dos and vendors, private to the couple."),
                   img("images/intertwine/cr1-registry.jpg", "Registry", cap="A registry with gifts and cash funds."),
-                  img("images/intertwine/o7-home-dark.jpg", "Dark mode", cap="Every screen works in light and dark mode.")]},
+                  img("images/intertwine/o7-home-dark.jpg", "Dark mode", cap="The app follows the phone’s light or dark mode.")]},
       {"type": "site", "title": "For guests: one link", "label": "Website",
        "intro": "Each guest gets a personal invite link. No app, no account, no password: open it, RSVP, and find everything about the weekend.",
        "desktop": "images/intertwine/site-desktop.jpg", "mobile": "images/intertwine/site-mobile.jpg",
        "cap": "The live guest website on desktop and phone, using the demo invite."},
       {"type": "phones", "title": "What guests can do", "label": "Guest · website",
-       "images": [img("images/intertwine/gs1-schedule.jpg", "Schedule", cap="The schedule, event by event, with maps and add-to-calendar."),
-                  img("images/intertwine/gw1-wear.jpg", "What to wear", cap="Dress codes with outfit ideas for each event."),
+       "images": [img("images/intertwine/gs1-schedule.jpg", "Schedule", cap="The schedule, event by event, with every reply in view."),
+                  img("images/intertwine/gh3-sent.jpg", "RSVP sent", cap="A clear confirmation, with add-to-calendar."),
                   img("images/intertwine/gd2-registry.jpg", "Guest registry", cap="“I’ll get this” claims a gift so nobody doubles up."),
-                  img("images/intertwine/gh3-sent.jpg", "RSVP sent", cap="RSVP in a tap, with a clear confirmation.")]},
+                  img("images/intertwine/g-rsvpall.jpg", "RSVP to every event", cap="One page to RSVP to every event at once.")]},
       {"type": "site", "who": "Couple", "title": "For couples: the app, on the web too", "label": "Couple website",
-       "intro": "Not every couple has an iPhone, and a developer account costs $99 a year. So the couple side also runs as a free website, with the same account, the same wedding and the same tabs. Changes made on the phone or the web show up on both.",
+       "intro": "Not every couple has an iPhone, and a developer account costs $99 a year. So the couple side also runs as a free website, with the same account, the same wedding and the same tabs. Both read from one shared database.",
        "desktop": "images/intertwine/cw-desktop.jpg", "mobile": "images/intertwine/cw-home.jpg",
        "cap": "The couple website with the Mia & Ryan demo wedding. Home leads with the countdown and a big card for the next event."},
       {"type": "phones", "title": "Built from feedback", "label": "Couple website",
-       "intro": "After the first version, feedback asked for a simpler registry, a bigger next event, a way to reset a password and fonts that match the brand. Each became a change on the site.",
+       "intro": "The first round of feedback asked for a simpler registry, a bigger next event, a way to reset a password and fonts that match the brand. Each became a change on the site.",
        "images": [img("images/intertwine/cw-registry.jpg", "Couple registry", cap="The Registry tab is just the gift list now."),
                   img("images/intertwine/cw-thanks.jpg", "Thank-you notes on Home", cap="Thank-you notes and other stores moved to Home, where couples check in daily."),
-                  img("images/intertwine/cw-guests.jpg", "Guest list", cap="Add a guest in one step and see who has replied."),
+                  img("images/intertwine/cw-guests.jpg", "Guest list", cap="Add one guest, paste a list or import a contacts file."),
                   img("images/intertwine/cw-forgot.jpg", "Reset password", cap="“Forgot password?” emails a link to choose a new one.")]},
+      {"type": "phones", "title": "Planning and mood boards", "label": "Couple and guest website",
+       "intro": "Class feedback led to a private Planning tab for the couple. Mood boards followed: a dress code is easier to follow when guests can see it.",
+       "images": [img("images/intertwine/cw-planning.jpg", "Planning to-do list", cap="A to-do list, with a starter checklist counted back from the wedding date."),
+                  img("images/intertwine/cw-vendors.jpg", "Vendor list", cap="Vendors with contacts and notes, linked to an event if needed."),
+                  img("images/intertwine/cw-quiz.jpg", "Mood board quiz", cap="Not sure of the look? Three questions pick a ready-made board."),
+                  img("images/intertwine/gw1-wear.jpg", "Mood board on the guest website", cap="Guests see the board right beside the dress code.")]},
       {"type": "system", "title": "The system", "label": "Brand pass",
        "intro": "Calm, warm and trustworthy: wedding planning is stressful, so the interface stays quiet. Colors and spacing live as tokens shared by Figma, the app and the website, so all three always match.",
        "colors": [("Canvas", "#FCF5E5", "Background"), ("Slate", "#3F5562", "Accent and buttons"), ("Ink", "#202B31", "Text"),
                   ("Sage", "#E3ECE2", "Success: RSVP yes"), ("Clay", "#9E3A3A", "Errors")],
-       "type_faces": [("Headings", "Elido", "The brand heading font, warm with a touch of romance. Both websites load it from Adobe Fonts; the app still uses the system font as a stand-in."),
+       "type_faces": [("Headings", "Elido", "The brand heading font, warm with a touch of romance. Both websites load it from Adobe Fonts; the app uses Alegreya Sans, a close match, until Elido is licensed for apps."),
                       ("Interface", "SF Pro", "Apple’s system font for body text and controls, so the app feels at home on iPhone.")],
        "images": [img("images/intertwine/components.jpg", "Component library", fit=True, bg="paper", ratio="1280/2000", maxw="760px", cap="The component library: buttons, fields, badges, cards, tabs and flow parts, all built on the shared color and spacing tokens.")]},
       {"type": "steps", "heading": "From site map to a working app.", "steps": [
@@ -86,11 +92,11 @@ PROJECTS = [
         ("Step 2", "Site map", "Every screen for both the couple and the guest."),
         ("Step 3", "Brand pass", "A script monogram, warm neutrals, tokens and components."),
         ("Step 4", "Build", "A SwiftUI iPhone app, a guest website and a couple website, all connected by Supabase."),
-        ("Now", "Test", "Testing with a real wedding, real invites and RSVPs, and fixing what breaks.")]},
-      {"type": "reflection", "label": "Where it stands", "quote": "Still in progress: one wedding, in one place.", "points": [
-        ("Working so far", "Designing both sides at once. Seeing the couple’s screen next to the guest’s made every feature, like RSVPs and the registry, connect end to end."),
-        ("What I’m learning", "Building it myself changes how I design: shared tokens and components save hours and keep Figma and code in sync."),
-        ("Next steps", "Finish testing with a real couple, add push notifications for new RSVPs and questions, bring Elido into the app, and share a test version with real users.")]},
+        ("Step 5", "Refine", "Feedback rounds added planning and mood boards, then one shared design across both websites, with the app updated to match.")]},
+      {"type": "reflection", "quote": "“Designing both sides at once made every feature connect end to end.”", "points": [
+        ("What worked", "Designing both sides at once. Seeing the couple’s screen next to the guest’s made every feature, like RSVPs and the registry, connect end to end."),
+        ("What I learned", "Building it myself changes how I design: shared tokens and components save hours and keep Figma and code in sync."),
+        ("Next time", "I’d test it through a real couple’s wedding, add push notifications for new RSVPs and questions, and put the app in real users’ hands with TestFlight.")]},
     ],
   },
   {
@@ -629,7 +635,7 @@ def page_home():
   <a class="featured" href="work/{feat['slug']}.html" style="text-decoration:none">
     {cover(feat, r).replace('class="cover', 'style="aspect-ratio:760/480" class="cover', 1)}
     <div class="text">
-      <span class="badge label">Featured · In progress</span>
+      <span class="badge label">Featured</span>
       <h2 class="display-l">{feat['title']}</h2>
       <p>{escape(feat['summary'])}</p>
       <p class="body-s muted">{feat['tags']} · {feat['year']}</p>
@@ -952,7 +958,7 @@ def page_about():
     <li><span class="heading-s">Information Architecture 1</span><span class="body-s muted">Fall 2025 · DreamCast</span></li>
     <li><span class="heading-s">Typography III</span><span class="body-s muted">Spring 2026 · VOWS, Splash Zone</span></li>
     <li><span class="heading-s">Graphic Design 4</span><span class="body-s muted">Fall 2026 · Droplet</span></li>
-    <li><span class="heading-s">Everyday Enhancements</span><span class="body-s muted">Fall 2026 · Intertwine (in progress)</span></li>
+    <li><span class="heading-s">Everyday Enhancements</span><span class="body-s muted">Fall 2026 · Intertwine</span></li>
   </ul></div>
   <div><h2 class="label muted">Experience</h2><ul>
     <li><span class="heading-s">Graphic Designer &amp; Manager</span><span class="body-s muted">Gator Graphix · Laconia, NH · 2024–2025. Custom boat graphics, signs and banners for a wide range of clients.</span></li>
