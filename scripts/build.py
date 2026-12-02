@@ -30,11 +30,11 @@ PROJECTS = [
   {
     "slug": "intertwine", "title": "Intertwine", "year": "2026", "featured": True,
     "tags": "iOS app · Website · Brand",
-    "summary": "One wedding, in one place: an iPhone app (and a matching website) where couples plan events, guests, a registry and vendors, and a website where every guest RSVPs with a personal link. Designed and built from research to working code.",
+    "summary": "One wedding, in one place: an iPhone app (and a matching website) where couples plan events, guests, a registry and vendors, and a website where every guest RSVPs with a personal link. Designed and built from research to working code, and now on the App Store.",
     "cover_phones": ["images/intertwine/o7-home.jpg", "images/intertwine/gh1-guesthome.jpg"],
     "eyebrow": "Case study · iOS app & website · 2026",
     "intro": "One wedding, in one place. Couples plan events, guests, a registry and vendors in an iPhone app or on the web, and each guest opens a personal invite link: no app or account needed.",
-    "buttons": [("Try the couple website", COUPLE_SITE), ("See the guest website", GUEST_SITE)],
+    "buttons": [("Get it on the App Store", "https://apps.apple.com/app/intertwine-weddings/id6841235747"), ("Try the couple website", COUPLE_SITE), ("See the guest website", GUEST_SITE)],
     "facts": [("My role", "Solo: research, UX/UI, brand, and building the app and website"), ("Timeline", "Fall 2026"),
               ("Course", "Everyday Enhancements, Module 3 · MassArt"), ("Tools", "Figma, Illustrator, SwiftUI, HTML/CSS/JS, Supabase")],
     "story": [
@@ -96,7 +96,7 @@ PROJECTS = [
       {"type": "reflection", "quote": "“Designing both sides at once made every feature connect end to end.”", "points": [
         ("What worked", "Designing both sides at once. Seeing the couple’s screen next to the guest’s made every feature, like RSVPs and the registry, connect end to end."),
         ("What I learned", "Building it myself changes how I design: shared tokens and components save hours and keep Figma and code in sync."),
-        ("Next time", "I’d test it through a real couple’s wedding, add push notifications for new RSVPs and questions, and put the app in real users’ hands with TestFlight.")]},
+        ("Next time", "I’d test it through a real couple’s wedding, add push notifications for new RSVPs and questions, and learn from the first App Store users.")]},
     ],
   },
   {
