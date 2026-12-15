@@ -214,7 +214,7 @@ PROJECTS = [
     "summary": "A one-night student exhibition of the work Communication Design students make outside of class. I co-curated the show and designed its posters, social posts, email and wall text.",
     "cover": img("images/fruits/cover.jpg", "The Fruits of Passion logo on a crimson gallery wall"),
     "eyebrow": "Case study · Exhibition design · 2026",
-    "intro": "Designers are artists too. Fruits of Passion pulled back the curtain on the paintings, photos, ceramics and animations Communication Design students make just because they love it: 30 works on the walls and 4 videos on the show’s website, for one night.",
+    "intro": "Designers are artists too. Fruits of Passion pulled back the curtain on the paintings, photos, ceramics and animations Communication Design students make just because they love it: 35 works by 19 artists, for one night.",
     "facts": [("My role", "Co-curator with Ella Berard and Sarah McMahon. I designed the posters, call for art, social posts, email and wall text"), ("Timeline", "Fall 2026 · Opening Dec 8, 2026"),
               ("Course", "AP1 Exhibits · MassArt"), ("Tools", "Illustrator, Photoshop, InDesign")],
     "hero": [img("images/fruits/hallway.jpg", "Visitors filling the DMC 3rd floor hallway during the exhibition", ratio="628/620"),
@@ -253,6 +253,8 @@ PROJECTS = [
       {"type": "images", "title": "Install day", "label": "December 6, 2026", "cols": 2,
        "images": [img("images/fruits/install-tables.jpg", "Labels and tools spread across tables in the hallway during install", ratio="4/3", cap="Labels, tools and a floor plan, spread out on folding tables."),
                   img("images/fruits/install-ready.jpg", "The finished hallway with the crimson logo wall and art on both sides", ratio="4/3", cap="The hallway, hung and ready for opening night.")]},
+      {"type": "video", "title": "Walk through the show", "label": "Video", "src": "videos/fruits-walkthrough.mp4", "poster": "images/fruits/walkthrough-poster.jpg", "ratio": "9/16", "maxw": "420px",
+       "cap": "A walk down the hallway after install: the logo wall, the work, the labels and the pull quotes."},
       {"type": "images", "title": "Opening night", "label": "December 8, 2026", "cols": 3,
        "images": [img("images/fruits/label-wall.jpg", "A painting hung above its wall label and artist quote", ratio="4/5", cap="Labels paired each work with the artist’s own words."),
                   img("images/fruits/visitors.jpg", "Visitors looking at paintings on the wall", ratio="4/5", cap="Visitors take in the work."),
@@ -866,7 +868,9 @@ def block_html(b, r):
         return f'<section class="process"><div class="wrap"><p class="label muted">{escape(b.get("label","Process"))}</p><h2 class="display-l">{escape(b["heading"])}</h2><div class="steps">{st}</div></div></section>\n'
     if t == "video":
         v = b
-        return f'''<section class="wrap">{head}<figure class="video"><video controls playsinline preload="none" poster="{r}{v["poster"]}"><source src="{r}{v["src"]}" type="video/mp4">Your browser can’t play this video.</video><figcaption class="body-s muted">{escape(v["cap"])}</figcaption></figure></section>\n'''
+        fs = f' style="max-width:{v["maxw"]};margin-inline:auto"' if v.get("maxw") else ""
+        vs = f' style="aspect-ratio:{v["ratio"]}"' if v.get("ratio") else ""
+        return f'''<section class="wrap">{head}<figure class="video"{fs}><video controls playsinline preload="none" poster="{r}{v["poster"]}"{vs}><source src="{r}{v["src"]}" type="video/mp4">Your browser can’t play this video.</video><figcaption class="body-s muted">{escape(v["cap"])}</figcaption></figure></section>\n'''
     if t == "reflection":
         items = "".join(f'<div><p class="label light">{escape(k)}</p><p class="body-l">{escape(v)}</p></div>' for k, v in b["points"])
         return f'''<section class="dark reflection"><div class="wrap">
