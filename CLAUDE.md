@@ -31,9 +31,10 @@ Read this first. It sums up everything done so far, so a new chat can pick up wi
 - Follows her "Beautiful Type Checklist": curly apostrophes, single spaces, no tracking on mixed case, no widows/orphans, en-dashes in ranges.
 
 ## Projects (Home order)
-Featured: **Intertwine** (final as of Nov 30, 2026; screenshots retaken with Mia & Ryan sample data). Then DreamCast, VOWS, The Bench Film Festival, Paws & Pastries, Splash Zone, Gator Graphix. Plus a Personal page (posters, sneakers, characters).
+Featured: **Intertwine** (final as of Nov 30, 2026; screenshots retaken with Mia & Ryan sample data). Then DreamCast, Droplet, Fruits of Passion, VOWS, Paws & Pastries, Splash Zone, Gator Graphix.
+- **Fruits of Passion** added Dec 15, 2026 (AP1 Exhibits, Fall 2026; sources in `~/Desktop/Classes/AP1 Exhibits`). Co-curated with Ella Berard and Sarah McMahon. Amanda designed the posters, call for art, social, email, wall labels and takeaways, **not the logo** (don't credit her for it). Reflection drafted by Claude. Plus a Personal page (posters, sneakers, characters).
 - **Droplet** added Oct 21, 2026 (after DreamCast). Still [check module] and [add design apps] in its facts; reflection drafted by Claude.
-- **Hidden** (`"hidden": True` in build.py): **Music Box**. Waiting for her images and text.
+- **Hidden** (`"hidden": True` in build.py): **The Bench Film Festival** (archived Dec 15, 2026, at Amanda's request; its images stay in `images/bench`), **Music Box**. Waiting for her images and text.
 - Verified facts: Bench fonts Social Gothic + Paralucent, Pantones 533/468/3546/4975/7544 C. VOWS fonts Elido (sans, wordmark/headlines) + Odile (serif), palette wine/butter/cream/gold/plum, 8 × 9.5 in. Paws fonts Decoy + Almarai. Intertwine fonts Elido (headings) + SF Pro (UI); both websites load Elido from Adobe Fonts; the app uses Alegreya Sans.
 
 ## Still open (ask her)
